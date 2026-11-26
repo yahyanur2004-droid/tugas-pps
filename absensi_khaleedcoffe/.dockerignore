@@ -1,0 +1,14 @@
+*
+!Dockerfile
+!backend/
+backend/*
+!backend/api.php
+!backend/database.php
+!backend/mailer.php
+!deploy/
+deploy/*
+!deploy/php.ini
+!deploy/public/
+deploy/public/*
+!deploy/public/api.php
+!deploy/public/health.txt

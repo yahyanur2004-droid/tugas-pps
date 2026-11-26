@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: khaleed-absensi-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health.txt
